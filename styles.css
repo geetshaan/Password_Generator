@@ -34,20 +34,19 @@
 }
 
 .entity{
-    display: grid;
-    
-    row-gap: 20px;
-    background-color: orange;
-    background-position: center;
+  display: grid;
+  padding: 30px;
+  row-gap: 20px;
+  background-color: orange;
+  background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
- padding-top: 30px;
- padding-bottom: 30px;
   width: 300px;
   margin: auto;
   margin-top: 50px;
   justify-items: center;
   border-radius: 10px;
+  border: 2px solid;
 }
 
 .heading{

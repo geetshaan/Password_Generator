@@ -66,6 +66,11 @@ button.addEventListener("click", () => {
         alert("Length should be atleast 3!");
         return"";
     }
+    if(range>20)
+    {
+      alert("Length should be less than 20!");
+      return"";  
+    }
     
     for(let i = 0; i < range; i++){
         let index = Math.floor(Math.random() * allowedChar.length);
